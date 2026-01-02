@@ -1,0 +1,8 @@
+# Environment files with secrets
+backend-social/.env
+backend-social/.env.BACKUP
+backend-social/current-task-def.json
+backend-social/new-task-def.json
+
+# OS files
+.DS_Store
