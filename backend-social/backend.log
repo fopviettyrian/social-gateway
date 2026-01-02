@@ -1,0 +1,2305 @@
+# command-line-arguments
+ld: warning: ignoring duplicate libraries: '-lwebp'
+2025/12/28 02:32:27 🚀 Starting X-18 Backend Server...
+2025/12/28 02:32:27 ✅ .env file loaded successfully
+2025/12/28 02:32:27 ✅ Configuration loaded (ENV: development)
+2025/12/28 02:32:27 ✅ ENCRYPTION_KEY configured (32 bytes) - TOTP encryption ready
+2025/12/28 02:32:27 ✅ Google OAuth configured (Client ID: 659860871739-9dh0mon...)
+2025/12/28 02:32:27 ✅ Apple OAuth configured (Client ID: com.tyriantrade.app)
+2025/12/28 02:32:27 ✅ Database connected successfully
+2025/12/28 02:32:27 ✅ PostgreSQL connected
+2025/12/28 02:32:27 ℹ️  Database migrations skipped (AUTO_MIGRATE not set)
+redis: 2025/12/28 02:32:27 redis.go:478: auto mode fallback: maintnotifications disabled due to handshake error: ERR unknown subcommand 'maint_notifications'. Try CLIENT HELP.
+2025/12/28 02:32:27 ✅ Redis connected successfully
+2025/12/28 02:32:27 ✅ Redis connected
+2025/12/28 02:32:27 ✅ CORS configured for: http://localhost:5173,http://127.0.0.1:5173,http://localhost:5174,http://localhost:5175,http://localhost:3000
+2025/12/28 02:32:27 ✅ TicketStore initialized (TTL: 60s)
+2025/12/28 02:32:27 📧 [EMAIL] frontend_url=http://localhost:5173
+2025/12/28 02:32:27 ✅ Resend email client initialized (from: noreply@tyriantrade.com)
+2025/12/28 02:32:27 ✅ Telegram notifications enabled
+2025/12/28 02:32:27 ✅ NotificationService initialized
+2025/12/28 02:32:27 ✅ CryptoAliasService initialized
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 ✅ [JWTUTIL] New JWT system initialized (mode: RS256, kid: dev-key-2024-11-19)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 ✅ [OAUTH] JWT util initialized (mode: RS256)
+2025/12/28 02:32:27 ✅ Google OAuth configured (OIDC): ClientID=659860...
+2025/12/28 02:32:27 ✅ Apple client_secret generated (length: 308, valid for 6 months)
+2025/12/28 02:32:27 ✅ Apple OAuth configured: ClientID=com.tyriantrade.app, TeamID=CYAMCL7B32
+2025/12/28 02:32:27 ✅ JWKS endpoint initialized (KID: dev-key-2024-11-19)
+📁 [PostsHandler] Media storage: Local filesystem (development mode)
+📁 Media storage: Local filesystem (development mode)
+2025/12/28 02:32:27 ✅ Stripe configured
+2025/12/28 02:32:27 ✅ CheckDeactivated middleware initialized
+2025/12/28 02:32:27 ✅ Cleanup service started (accounts: 6h, sessions: 1h, cache: 30min)
+2025/12/28 02:32:27 ✅ Subscription renewal service started (checking every 1 hour)
+2025/12/28 02:32:27 ✅ JWKS endpoint configured at /.well-known/jwks.json
+2025/12/28 02:32:27 ✅ Apple domain verification endpoint configured at /.well-known/apple-developer-domain-association.txt
+2025/12/28 02:32:27 [SubscriptionRenewal] Service started - checking every 1 hour
+2025/12/28 02:32:27 [SubscriptionRenewal] Starting renewal check...
+2025/12/28 02:32:27 [Cleanup] Starting scheduled cleanup tasks...
+2025/12/28 02:32:27 [Cleanup] All scheduled cleanup tasks started
+2025/12/28 02:32:27 [Cleanup] Running initial Cache Cleanup...
+2025/12/28 02:32:27 [Cleanup] Starting cache cleanup...
+2025/12/28 02:32:27 [Cleanup] Cache cleanup complete
+2025/12/28 02:32:27 [Cleanup] Running initial Session Cleanup...
+2025/12/28 02:32:27 [Cleanup] Starting expired sessions cleanup...
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 [Cleanup] Running initial Account Deletion...
+2025/12/28 02:32:27 [Cleanup] Starting deactivated accounts cleanup...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 ✅ /api/totp/status registered with OptionalJWT (before /totp group)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 [Cleanup] Expired sessions cleanup complete
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 [SubscriptionRenewal] No expired subscriptions found
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 [Cleanup] No accounts to delete
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🧪 DEV: Test marketplace purchase endpoint enabled at /api/debug/marketplace/create-test-purchase (ENV=development)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🧪 DEV: TOTP debug endpoints enabled at /api/debug/totp/current-code and /api/debug/totp/status
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 ✅ Marketplace products API enabled (GET: public, POST: protected + KYC)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Starting JWT configuration load from ENV
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_MODE="RS256"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] RS256_KID="dev-key-2024-11-19"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ISSUER="tyriantrade-auth"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_AUDIENCE="tyriantrade-api"
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_ACCESS_TTL empty, using default: 15m
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] JWT_REFRESH_TTL empty, using default: 720h
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] TTL settings: Access=15m0s, Refresh=720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Mode: RS256 (asymmetric)
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] Loading RSA private key...
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Attempting to load RSA private key from ENV
+2025/12/28 02:32:27 🔑 [RSA_LOAD] JWT_PRIVATE_KEY_PEM_B64 not found, trying alternatives
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Found RS256_PRIVATE_PEM (length: 1703)
+2025/12/28 02:32:27 🔑 [RSA_LOAD] Parsing RSA private key from PEM...
+2025/12/28 02:32:27 ✅ [RSA_LOAD] RSA private key parsed successfully
+2025/12/28 02:32:27    Key size: 2048 bits
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] RSA keys loaded successfully
+2025/12/28 02:32:27 ✅ [JWT_CONFIG] Configuration loaded successfully:
+2025/12/28 02:32:27    Mode: RS256
+2025/12/28 02:32:27    KID: dev-key-2024-11-19
+2025/12/28 02:32:27    Issuer: tyriantrade-auth
+2025/12/28 02:32:27    Audience: tyriantrade-api
+2025/12/28 02:32:27    Access TTL: 15m0s
+2025/12/28 02:32:27    Refresh TTL: 720h0m0s
+2025/12/28 02:32:27 🔧 [JWT_CONFIG] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2025/12/28 02:32:27 ✅ WebSocket ticket endpoint configured at POST /api/ws/ticket
+2025/12/28 02:32:27 ✅ Test WebSocket route configured at /ws/test (NO AUTH)
+2025/12/28 02:32:27 ✅ Media handler with Range support configured (Safari 206 Partial Content)
+2025/12/28 02:32:27 🚀 Server running on http://0.0.0.0:8080
+
+ ┌───────────────────────────────────────────────────┐ 
+ │                 X-18 Backend API                  │ 
+ │                   Fiber v2.52.9                   │ 
+ │               http://127.0.0.1:8080               │ 
+ │       (bound on host 0.0.0.0 and port 8080)       │ 
+ │                                                   │ 
+ │ Handlers ........... 462  Processes ........... 1 │ 
+ │ Prefork ....... Disabled  PID ............. 38666 │ 
+ └───────────────────────────────────────────────────┘ 
+
+signal: killed

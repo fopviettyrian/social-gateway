@@ -1,0 +1,2 @@
+# This file ensures the .well-known directory is committed to git
+# The actual apple-developer-domain-association.txt file must be downloaded from Apple Developer Console

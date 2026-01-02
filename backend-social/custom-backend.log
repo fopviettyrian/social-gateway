@@ -1,0 +1,618 @@
+2025/11/11 18:20:40 🚀 Starting X-18 Backend Server...
+2025/11/11 18:20:40 ✅ .env file loaded successfully
+2025/11/11 18:20:40 ✅ Configuration loaded (ENV: development)
+2025/11/11 18:20:40 ✅ Google OAuth configured (Client ID: 659860871739-9dh0mon...)
+2025/11/11 18:20:40 ✅ Apple OAuth configured (Client ID: com.tyriantrade.app)
+2025/11/11 18:20:40 ✅ Database connected successfully
+2025/11/11 18:20:40 ✅ PostgreSQL connected
+2025/11/11 18:20:40 🔄 Running database migrations...
+2025/11/11 18:20:41 🔧 Applying custom SQL migrations...
+2025/11/11 18:20:41 ✅ Admin role set for kyvaldov@gmail.com
+2025/11/11 18:20:41 ✅ Migrations completed successfully
+2025/11/11 18:20:41 ✅ Database migrations completed
+redis: 2025/11/11 18:20:41 redis.go:478: auto mode fallback: maintnotifications disabled due to handshake error: ERR unknown subcommand 'maint_notifications'. Try CLIENT HELP.
+2025/11/11 18:20:41 ✅ Redis connected successfully
+2025/11/11 18:20:41 ✅ Redis connected
+2025/11/11 18:20:41 ✅ CORS configured for: http://localhost:5173,http://localhost:5174,http://localhost:5175,http://localhost:3000
+2025/11/11 18:20:41 ✅ Resend email client initialized (from: noreply@tyriantrade.com)
+2025/11/11 18:20:41 ✅ Google OAuth configured (OIDC): ClientID=659860...
+2025/11/11 18:20:41 ✅ Apple client_secret generated (length: 308, valid for 6 months)
+2025/11/11 18:20:41 ✅ Apple OAuth configured: ClientID=com.tyriantrade.app, TeamID=CYAMCL7B32
+📁 Media storage: Local filesystem (development mode)
+2025/11/11 18:20:41 ✅ Stripe configured
+2025/11/11 18:20:41 ✅ Cleanup service started (accounts: 6h, sessions: 1h, cache: 30min)
+2025/11/11 18:20:41 [Cleanup] Starting scheduled cleanup tasks...
+2025/11/11 18:20:41 [Cleanup] All scheduled cleanup tasks started
+2025/11/11 18:20:41 [Cleanup] Running initial Cache Cleanup...
+2025/11/11 18:20:41 [Cleanup] Starting cache cleanup...
+2025/11/11 18:20:41 [Cleanup] Cache cleanup complete
+2025/11/11 18:20:41 [Cleanup] Running initial Session Cleanup...
+2025/11/11 18:20:41 [Cleanup] Running initial Account Deletion...
+2025/11/11 18:20:41 [Cleanup] Starting deactivated accounts cleanup...
+2025/11/11 18:20:41 [Cleanup] Starting expired sessions cleanup...
+2025/11/11 18:20:41 🚀 Server running on http://0.0.0.0:8080
+2025/11/11 18:20:41 [Cleanup] No accounts to delete
+
+ ┌───────────────────────────────────────────────────┐ 
+ │                 X-18 Backend API                  │ 
+ │                   Fiber v2.52.9                   │ 
+ │               http://127.0.0.1:8080               │ 
+ │       (bound on host 0.0.0.0 and port 8080)       │ 
+ │                                                   │ 
+ │ Handlers ........... 265  Processes ........... 1 │ 
+ │ Prefork ....... Disabled  PID ............. 32595 │ 
+ └───────────────────────────────────────────────────┘ 
+
+2025/11/11 18:20:41 [Cleanup] Expired sessions cleanup complete
+[18:20:52] 401 - POST /api/auth/login (  55.874084ms)
+[18:21:12] 404 - GET /api/health (     20.333µs)
+[18:21:20] 401 - POST /api/auth/login (  78.733958ms)
+[18:24:09] 401 - GET /api/users/me (      58.75µs)
+[18:24:09] 204 - OPTIONS /api/auth/refresh (     11.917µs)
+[18:24:09] 200 - POST /api/auth/refresh (   7.417792ms)
+[18:24:09] 204 - OPTIONS /api/users/username/devidandersoncrypto (      7.958µs)
+2025/11/11 18:24:09 [GetUserByUsername] Looking up user: devidandersoncrypto
+2025/11/11 18:24:09 [GetUserByUsername] Found user devidandersoncrypto (ID: 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868)
+2025/11/11 18:24:09 [GetUserByUsername] avatar_url from DB: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:09 [GetUserByUsername] header_url from DB: 
+2025/11/11 18:24:09 [GetUserByUsername] After ToPublic() - avatar_url: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:09 [GetUserByUsername] After ToPublic() - header_url: 
+[18:24:09] 200 - GET /api/users/username/devidandersoncrypto (  33.485084ms)
+[18:24:09] 204 - OPTIONS /api/users/8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868/posts (      4.709µs)
+2025/11/11 18:24:09 [GetUserPosts] Post 81f21e7f-388e-4b7f-9041-e7acb5f592ce: AccessLevel=premium, PriceCents=500
+2025/11/11 18:24:09 [GetUserPosts] Post 6fe33ac4-2472-47a2-a3a5-a388df113c19: AccessLevel=pay-per-post, PriceCents=500
+2025/11/11 18:24:09 [GetUserPosts] Post a07a1246-ab88-455d-931d-7b87479c5064: AccessLevel=pay-per-post, PriceCents=500
+2025/11/11 18:24:09 [GetUserPosts] Post 6dc228e0-02d8-4696-b6aa-f8e6addd4fe9: AccessLevel=pay-per-post, PriceCents=500
+2025/11/11 18:24:09 [GetUserPosts] Post 3e1270f9-e51b-4373-8cb9-3357593dd6cf: AccessLevel=pay-per-post, PriceCents=500
+2025/11/11 18:24:09 [GetUserPosts] Post 58b30564-2af4-4dc2-b446-5f2cd79ba03e: AccessLevel=pay-per-post, PriceCents=500
+2025/11/11 18:24:09 [GetUserPosts] Post 48481d44-f885-4151-94dd-2a0736b2319a: AccessLevel=pay-per-post, PriceCents=500
+2025/11/11 18:24:09 [GetUserPosts] Post 2296289c-d03c-4803-9ad0-4fddd64b6d8f: AccessLevel=pay-per-post, PriceCents=500
+2025/11/11 18:24:09 [GetUserPosts] Post 4456f27d-3578-48d1-955b-0b34c7beee0f: AccessLevel=pay-per-post, PriceCents=3300
+2025/11/11 18:24:09 [GetUserPosts] Post 7e508e4b-c387-4be0-b8c5-9d8dba65f9ff: AccessLevel=premium, PriceCents=500
+2025/11/11 18:24:09 [GetUserPosts] Post 3310a9cd-a0c5-4358-98c2-f276eeb02890: AccessLevel=pay-per-post, PriceCents=5500
+[18:24:09] 200 - GET /api/users/8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868/posts (   4.495375ms)
+[18:24:09] 204 - OPTIONS /api/users/8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868/followers (      5.584µs)
+[18:24:09] 200 - GET /api/users/8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868/followers (   1.118208ms)
+[18:24:09] 204 - OPTIONS /api/widgets/news (      5.041µs)
+[18:24:09] 204 - OPTIONS /api/widgets/trending-tickers (      29.25µs)
+[18:24:09] 204 - OPTIONS /api/widgets/top-authors (     13.291µs)
+[18:24:09] 200 - GET /api/widgets/news (   1.044334ms)
+[18:24:09] 200 - GET /api/widgets/trending-tickers (   1.694375ms)
+[18:24:09] 200 - GET /api/widgets/top-authors (   7.004916ms)
+2025/11/11 18:24:09 [GetUserByUsername] Looking up user: devidandersoncrypto
+2025/11/11 18:24:09 [GetUserByUsername] Looking up user: devidandersoncrypto
+2025/11/11 18:24:09 [GetUserByUsername] Looking up user: devidandersoncrypto
+2025/11/11 18:24:09 [GetUserByUsername] Found user devidandersoncrypto (ID: 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868)
+2025/11/11 18:24:09 [GetUserByUsername] avatar_url from DB: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:09 [GetUserByUsername] header_url from DB: 
+2025/11/11 18:24:09 [GetUserByUsername] After ToPublic() - avatar_url: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:09 [GetUserByUsername] After ToPublic() - header_url: 
+[18:24:09] 200 - GET /api/users/username/devidandersoncrypto (        847µs)
+2025/11/11 18:24:09 [GetUserByUsername] Found user devidandersoncrypto (ID: 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868)
+2025/11/11 18:24:09 [GetUserByUsername] avatar_url from DB: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:09 [GetUserByUsername] header_url from DB: 
+2025/11/11 18:24:09 [GetUserByUsername] After ToPublic() - avatar_url: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:09 [GetUserByUsername] After ToPublic() - header_url: 
+[18:24:09] 200 - GET /api/users/username/devidandersoncrypto (   1.205667ms)
+2025/11/11 18:24:09 [GetUserByUsername] Looking up user: devidandersoncrypto
+2025/11/11 18:24:09 [GetUserByUsername] Looking up user: devidandersoncrypto
+2025/11/11 18:24:09 [GetUserByUsername] Looking up user: devidandersoncrypto
+2025/11/11 18:24:09 [GetUserByUsername] Looking up user: devidandersoncrypto
+2025/11/11 18:24:09 [GetUserByUsername] Found user devidandersoncrypto (ID: 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868)
+2025/11/11 18:24:09 [GetUserByUsername] avatar_url from DB: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:09 [GetUserByUsername] header_url from DB: 
+2025/11/11 18:24:09 [GetUserByUsername] After ToPublic() - avatar_url: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:09 [GetUserByUsername] After ToPublic() - header_url: 
+2025/11/11 18:24:09 [GetUserByUsername] Found user devidandersoncrypto (ID: 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868)
+2025/11/11 18:24:09 [GetUserByUsername] avatar_url from DB: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:09 [GetUserByUsername] header_url from DB: 
+2025/11/11 18:24:09 [GetUserByUsername] After ToPublic() - avatar_url: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:09 [GetUserByUsername] After ToPublic() - header_url: 
+[18:24:09] 200 - 2025/11/11 18:24:09 [GetUserByUsername] Looking up user: devidandersoncrypto
+GET /api/users/username/devidandersoncrypto (    784.458µs)
+[18:24:09] 200 - GET /api/users/username/devidandersoncrypto (   1.010875ms)
+2025/11/11 18:24:09 [GetUserByUsername] Found user devidandersoncrypto (ID: 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868)
+2025/11/11 18:24:09 [GetUserByUsername] avatar_url from DB: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:09 [GetUserByUsername] header_url from DB: 
+2025/11/11 18:24:09 [GetUserByUsername] After ToPublic() - avatar_url: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:09 [GetUserByUsername] After ToPublic() - header_url: 
+[18:24:09] 200 - GET /api/users/username/devidandersoncrypto (    386.625µs)
+2025/11/11 18:24:09 [GetUserByUsername] Looking up user: devidandersoncrypto
+2025/11/11 18:24:09 [GetUserByUsername] Looking up user: devidandersoncrypto
+2025/11/11 18:24:09 [GetUserByUsername] Looking up user: devidandersoncrypto
+2025/11/11 18:24:09 [GetUserByUsername] Found user devidandersoncrypto (ID: 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868)
+2025/11/11 18:24:09 [GetUserByUsername] avatar_url from DB: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:09 [GetUserByUsername] header_url from DB: 
+2025/11/11 18:24:09 [GetUserByUsername] After ToPublic() - avatar_url: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:09 [GetUserByUsername] After ToPublic() - header_url: 
+[18:24:09] 200 - GET /api/users/username/devidandersoncrypto (    1.45325ms)
+2025/11/11 18:24:09 [GetUserByUsername] Found user devidandersoncrypto (ID: 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868)
+2025/11/11 18:24:09 [GetUserByUsername] avatar_url from DB: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:09 [GetUserByUsername] header_url from DB: 
+2025/11/11 18:24:09 [GetUserByUsername] After ToPublic() - avatar_url: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:09 [GetUserByUsername] After ToPublic() - header_url: 
+[18:24:09] 200 - GET /api/users/username/devidandersoncrypto (   1.333916ms)
+2025/11/11 18:24:09 [GetUserByUsername] Found user devidandersoncrypto (ID: 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868)
+2025/11/11 18:24:09 [GetUserByUsername] avatar_url from DB: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:09 [GetUserByUsername] header_url from DB: 
+2025/11/11 18:24:09 [GetUserByUsername] After ToPublic() - avatar_url: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:09 [GetUserByUsername] After ToPublic() - header_url: 
+[18:24:09] 200 - GET /api/users/username/devidandersoncrypto (     12.888ms)
+2025/11/11 18:24:09 [GetUserByUsername] Found user devidandersoncrypto (ID: 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868)
+2025/11/11 18:24:09 [GetUserByUsername] avatar_url from DB: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:09 [GetUserByUsername] header_url from DB: 
+2025/11/11 18:24:09 [GetUserByUsername] After ToPublic() - avatar_url: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:09 [GetUserByUsername] After ToPublic() - header_url: 
+[18:24:09] 200 - GET /api/users/username/devidandersoncrypto (  10.802458ms)
+2025/11/11 18:24:09 [GetUserByUsername] Found user devidandersoncrypto (ID: 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868)
+2025/11/11 18:24:09 [GetUserByUsername] avatar_url from DB: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:09 [GetUserByUsername] header_url from DB: 
+2025/11/11 18:24:09 [GetUserByUsername] After ToPublic() - avatar_url: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:09 [GetUserByUsername] After ToPublic() - header_url: 
+[18:24:09] 200 - GET /api/users/username/devidandersoncrypto (  13.119583ms)
+2025/11/11 18:24:09 [GetUserByUsername] Found user devidandersoncrypto (ID: 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868)
+2025/11/11 18:24:09 [GetUserByUsername] avatar_url from DB: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:09 [GetUserByUsername] header_url from DB: 
+2025/11/11 18:24:09 [GetUserByUsername] After ToPublic() - avatar_url: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:09 [GetUserByUsername] After ToPublic() - header_url: 
+[18:24:09] 200 - GET /api/users/username/devidandersoncrypto (  12.133417ms)
+[18:24:12] 204 - OPTIONS /api/timeline/explore (       7.75µs)
+[18:24:12] 200 - GET /api/timeline/explore (   2.106458ms)
+[18:24:12] 304 - GET /storage/media/67fcddf2-94fd-44cc-a7d2-57b34d913ade.jpeg (   2.014375ms)
+[18:24:12] 304 - GET /storage/media/38117423-6239-4c8e-834a-d1b4e06432bb.jpeg (    645.667µs)
+[18:24:12] 304 - GET /storage/media/945eddbd-b68b-419e-9fb8-4282d3ca5f5c.jpeg (    135.833µs)
+[18:24:12] 304 - GET /storage/media/a2ea79ff-c1a6-469f-bfd4-35f7e75fa9b3.jpeg (     48.625µs)
+[18:24:12] 304 - GET /storage/media/388e37d9-8272-485c-ae52-2b3e7c306855.jpeg (     46.542µs)
+[18:24:12] 304 - GET /storage/media/f620d93c-abeb-43ef-b773-aafa595a55dc.jpeg (       72.5µs)
+[18:24:12] 304 - GET /storage/media/7c9235ae-08f1-43d2-90cc-ae2937ba6e03.png (     40.458µs)
+[18:24:12] 304 - GET /storage/media/f11cfd0c-a821-45bb-a480-d7ad40b87937.jpeg (     43.458µs)
+[18:24:12] 304 - GET /storage/media/e4de1d0d-6e3a-4969-9b8f-57e3cb691134.jpeg (     40.708µs)
+[18:24:12] 304 - GET /storage/media/ed7d0bc1-fdda-4d44-9f34-a8c5bbf91521.jpg (     39.167µs)
+[18:24:12] 304 - GET /storage/media/0a019ec0-31c3-4943-9207-c30401f9c59c.jpeg (     44.667µs)
+2025/11/11 18:24:12 [GetUserByUsername] Looking up user: devidandersoncrypto
+2025/11/11 18:24:12 [GetUserByUsername] Looking up user: devidandersoncrypto
+2025/11/11 18:24:12 [GetUserByUsername] Looking up user: devidandersoncrypto
+2025/11/11 18:24:12 [GetUserByUsername] Found user devidandersoncrypto (ID: 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868)
+2025/11/11 18:24:12 [GetUserByUsername] avatar_url from DB: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:12 [GetUserByUsername] header_url from DB: 
+2025/11/11 18:24:12 [GetUserByUsername] After ToPublic() - avatar_url: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:12 [GetUserByUsername] After ToPublic() - header_url: 
+[18:24:12] 200 - GET /api/users/username/devidandersoncrypto (        666µs)
+2025/11/11 18:24:12 [GetUserByUsername] Found user devidandersoncrypto (ID: 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868)
+2025/11/11 18:24:12 [GetUserByUsername] avatar_url from DB: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:12 [GetUserByUsername] header_url from DB: 
+2025/11/11 18:24:12 [GetUserByUsername] After ToPublic() - avatar_url: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:12 [GetUserByUsername] After ToPublic() - header_url: 
+[18:24:12] 200 - GET /api/users/username/devidandersoncrypto (    781.458µs)
+2025/11/11 18:24:12 [GetUserByUsername] Looking up user: devidandersoncrypto
+2025/11/11 18:24:12 [GetUserByUsername] Looking up user: devidandersoncrypto
+2025/11/11 18:24:12 [GetUserByUsername] Looking up user: devidandersoncrypto
+2025/11/11 18:24:12 [GetUserByUsername] Found user devidandersoncrypto (ID: 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868)
+2025/11/11 18:24:12 [GetUserByUsername] avatar_url from DB: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:12 [GetUserByUsername] header_url from DB: 
+2025/11/11 18:24:12 [GetUserByUsername] After ToPublic() - avatar_url: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:12 [GetUserByUsername] After ToPublic() - header_url: 
+[18:24:12] 200 - GET /api/users/username/devidandersoncrypto (   1.190625ms)
+2025/11/11 18:24:12 [GetUserByUsername] Found user devidandersoncrypto (ID: 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868)
+2025/11/11 18:24:12 [GetUserByUsername] avatar_url from DB: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:12 [GetUserByUsername] header_url from DB: 
+2025/11/11 18:24:12 [GetUserByUsername] After ToPublic() - avatar_url: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:12 [GetUserByUsername] After ToPublic() - header_url: 
+[18:24:12] 200 - GET /api/users/username/devidandersoncrypto (    996.417µs)
+2025/11/11 18:24:12 [GetUserByUsername] Looking up user: devidandersoncrypto
+2025/11/11 18:24:12 [GetUserByUsername] Looking up user: devidandersoncrypto
+2025/11/11 18:24:12 [GetUserByUsername] Found user devidandersoncrypto (ID: 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868)
+2025/11/11 18:24:12 [GetUserByUsername] avatar_url from DB: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:12 [GetUserByUsername] header_url from DB: 
+2025/11/11 18:24:12 [GetUserByUsername] After ToPublic() - avatar_url: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:12 [GetUserByUsername] After ToPublic() - header_url: 
+2025/11/11 18:24:12 [GetUserByUsername] Found user devidandersoncrypto (ID: 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868)
+[18:24:12] 200 - GET /api/users/username/devidandersoncrypto (    444.375µs)
+2025/11/11 18:24:12 [GetUserByUsername] avatar_url from DB: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:12 [GetUserByUsername] header_url from DB: 
+2025/11/11 18:24:12 [GetUserByUsername] After ToPublic() - avatar_url: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:12 [GetUserByUsername] After ToPublic() - header_url: 
+[18:24:12] 200 - GET /api/users/username/devidandersoncrypto (    320.541µs)
+2025/11/11 18:24:12 [GetUserByUsername] Looking up user: devidandersoncrypto
+2025/11/11 18:24:12 [GetUserByUsername] Found user devidandersoncrypto (ID: 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868)
+2025/11/11 18:24:12 [GetUserByUsername] avatar_url from DB: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:12 [GetUserByUsername] header_url from DB: 
+2025/11/11 18:24:12 [GetUserByUsername] After ToPublic() - avatar_url: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:12 [GetUserByUsername] After ToPublic() - header_url: 
+[18:24:12] 200 - GET /api/users/username/devidandersoncrypto (    199.875µs)
+2025/11/11 18:24:12 [GetUserByUsername] Looking up user: devidandersoncrypto
+2025/11/11 18:24:12 [GetUserByUsername] Found user devidandersoncrypto (ID: 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868)
+2025/11/11 18:24:12 [GetUserByUsername] avatar_url from DB: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:12 [GetUserByUsername] header_url from DB: 
+2025/11/11 18:24:12 [GetUserByUsername] After ToPublic() - avatar_url: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:12 [GetUserByUsername] After ToPublic() - header_url: 
+[18:24:12] 200 - GET /api/users/username/devidandersoncrypto (    124.875µs)
+2025/11/11 18:24:12 [GetUserByUsername] Looking up user: devidandersoncrypto
+2025/11/11 18:24:12 [GetUserByUsername] Found user devidandersoncrypto (ID: 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868)
+2025/11/11 18:24:12 [GetUserByUsername] avatar_url from DB: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:12 [GetUserByUsername] header_url from DB: 
+2025/11/11 18:24:12 [GetUserByUsername] After ToPublic() - avatar_url: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:12 [GetUserByUsername] After ToPublic() - header_url: 
+[18:24:12] 200 - GET /api/users/username/devidandersoncrypto (    222.625µs)
+[18:24:12] 200 - GET /api/widgets/news (    327.792µs)
+[18:24:12] 200 - GET /api/widgets/news (   1.311292ms)
+[18:24:12] 200 - GET /api/widgets/trending-tickers (   1.682292ms)
+2025/11/11 18:24:12 [GetUserByUsername] Found user devidandersoncrypto (ID: 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868)
+2025/11/11 18:24:12 [GetUserByUsername] avatar_url from DB: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:12 [GetUserByUsername] header_url from DB: 
+2025/11/11 18:24:12 [GetUserByUsername] After ToPublic() - avatar_url: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:12 [GetUserByUsername] After ToPublic() - header_url: 
+[18:24:12] 200 - GET /api/users/username/devidandersoncrypto (   8.096542ms)
+2025/11/11 18:24:12 [GetUserByUsername] Found user devidandersoncrypto (ID: 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868)
+2025/11/11 18:24:12 [GetUserByUsername] avatar_url from DB: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:12 [GetUserByUsername] header_url from DB: 
+2025/11/11 18:24:12 [GetUserByUsername] After ToPublic() - avatar_url: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:12 [GetUserByUsername] After ToPublic() - header_url: 
+[18:24:12] 200 - GET /api/users/username/devidandersoncrypto (   7.536834ms)
+[18:24:12] 200 - GET /api/widgets/top-authors (  11.354208ms)
+[18:24:19] 401 - GET /api/users/me (     31.541µs)
+[18:24:19] 204 - OPTIONS /api/auth/refresh (     11.542µs)
+[18:24:19] 200 - POST /api/auth/refresh (   4.850417ms)
+[18:24:19] 204 - OPTIONS /api/timeline/explore (      5.917µs)
+[18:24:19] 200 - GET /api/timeline/explore (   2.512208ms)
+[18:24:19] 200 - GET /storage/media/67fcddf2-94fd-44cc-a7d2-57b34d913ade.jpeg (     69.958µs)
+[18:24:19] 200 - GET /storage/media/38117423-6239-4c8e-834a-d1b4e06432bb.jpeg (     56.917µs)
+[18:24:19] 200 - GET /storage/media/945eddbd-b68b-419e-9fb8-4282d3ca5f5c.jpeg (     61.375µs)
+[18:24:19] 200 - GET /storage/media/a2ea79ff-c1a6-469f-bfd4-35f7e75fa9b3.jpeg (     37.625µs)
+[18:24:19] 200 - GET /storage/media/388e37d9-8272-485c-ae52-2b3e7c306855.jpeg (       32.5µs)
+[18:24:19] 200 - GET /storage/media/f620d93c-abeb-43ef-b773-aafa595a55dc.jpeg (     32.792µs)
+[18:24:19] 200 - GET /storage/media/7c9235ae-08f1-43d2-90cc-ae2937ba6e03.png (      37.25µs)
+[18:24:19] 200 - GET /storage/media/f11cfd0c-a821-45bb-a480-d7ad40b87937.jpeg (     38.167µs)
+[18:24:19] 200 - GET /storage/media/e4de1d0d-6e3a-4969-9b8f-57e3cb691134.jpeg (     45.792µs)
+[18:24:19] 200 - GET /storage/media/ed7d0bc1-fdda-4d44-9f34-a8c5bbf91521.jpg (     44.125µs)
+[18:24:19] 200 - GET /storage/media/0a019ec0-31c3-4943-9207-c30401f9c59c.jpeg (     44.292µs)
+[18:24:19] 204 - OPTIONS /api/users/username/devidandersoncrypto (      9.375µs)
+[18:24:19] 204 - OPTIONS /api/users/username/devidandersoncrypto (      3.709µs)
+[18:24:19] 204 - OPTIONS /api/users/username/devidandersoncrypto (      3.834µs)
+[18:24:19] 204 - OPTIONS /api/users/username/devidandersoncrypto (          3µs)
+[18:24:19] 204 - OPTIONS /api/users/username/devidandersoncrypto (      3.542µs)
+[18:24:19] 204 - OPTIONS /api/users/username/devidandersoncrypto (      1.833µs)
+[18:24:19] 204 - OPTIONS /api/users/username/devidandersoncrypto (      5.333µs)
+[18:24:19] 204 - OPTIONS /api/users/username/devidandersoncrypto (      1.625µs)
+[18:24:19] 204 - OPTIONS /api/users/username/devidandersoncrypto (        2.5µs)
+[18:24:19] 204 - OPTIONS /api/users/username/devidandersoncrypto (       1.25µs)
+[18:24:19] 204 - OPTIONS /api/users/username/devidandersoncrypto (      1.166µs)
+[18:24:19] 204 - OPTIONS /api/widgets/news (          2µs)
+[18:24:19] 204 - OPTIONS /api/widgets/news (      1.583µs)
+[18:24:19] 204 - OPTIONS /api/widgets/trending-tickers (        958ns)
+[18:24:19] 204 - OPTIONS /api/widgets/top-authors (      1.208µs)
+2025/11/11 18:24:19 [GetUserByUsername] Looking up user: devidandersoncrypto
+2025/11/11 18:24:19 [GetUserByUsername] Looking up user: devidandersoncrypto
+2025/11/11 18:24:19 [GetUserByUsername] Looking up user: devidandersoncrypto
+2025/11/11 18:24:19 [GetUserByUsername] Looking up user: devidandersoncrypto
+2025/11/11 18:24:19 [GetUserByUsername] Looking up user: devidandersoncrypto
+2025/11/11 18:24:19 [GetUserByUsername] Found user devidandersoncrypto (ID: 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868)
+2025/11/11 18:24:19 [GetUserByUsername] avatar_url from DB: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:19 [GetUserByUsername] header_url from DB: 
+2025/11/11 18:24:19 [GetUserByUsername] After ToPublic() - avatar_url: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:19 [GetUserByUsername] Found user devidandersoncrypto (ID: 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868)
+2025/11/11 18:24:19 [GetUserByUsername] avatar_url from DB: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:19 [GetUserByUsername] header_url from DB: 
+2025/11/11 18:24:19 [GetUserByUsername] After ToPublic() - avatar_url: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:19 [GetUserByUsername] After ToPublic() - header_url: 
+[18:24:19] 200 - GET2025/11/11 18:24:19 [GetUserByUsername] After ToPublic() - header_url: 
+ /api/users/username/devidandersoncrypto (   1.512958ms)
+[18:24:19] 200 - GET /api/users/username/devidandersoncrypto (   1.092625ms)
+2025/11/11 18:24:19 [GetUserByUsername] Found user devidandersoncrypto (ID: 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868)
+2025/11/11 18:24:19 [GetUserByUsername] avatar_url from DB: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:19 [GetUserByUsername] header_url from DB: 
+2025/11/11 18:24:19 [GetUserByUsername] After ToPublic() - avatar_url: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:19 [GetUserByUsername] After ToPublic() - header_url: 
+[18:24:19] 200 - GET /api/users/username/devidandersoncrypto (    259.917µs)
+2025/11/11 18:24:19 [GetUserByUsername] Looking up user: devidandersoncrypto
+2025/11/11 18:24:19 [GetUserByUsername] Found user devidandersoncrypto (ID: 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868)
+2025/11/11 18:24:19 [GetUserByUsername] avatar_url from DB: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:19 [GetUserByUsername] header_url from DB: 
+2025/11/11 18:24:19 [GetUserByUsername] After ToPublic() - avatar_url: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:19 [GetUserByUsername] After ToPublic() - header_url: 
+[18:24:19] 200 - GET /api/users/username/devidandersoncrypto (    368.209µs)
+2025/11/11 18:24:19 [GetUserByUsername] Looking up user: devidandersoncrypto
+2025/11/11 18:24:19 [GetUserByUsername] Looking up user: devidandersoncrypto
+2025/11/11 18:24:19 [GetUserByUsername] Found user devidandersoncrypto (ID: 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868)
+2025/11/11 18:24:19 [GetUserByUsername] avatar_url from DB: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:19 [GetUserByUsername] header_url from DB: 
+2025/11/11 18:24:19 [GetUserByUsername] After ToPublic() - avatar_url: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:19 [GetUserByUsername] After ToPublic() - header_url: 
+[18:24:19] 200 - GET /api/users/username/devidandersoncrypto (     313.75µs)
+2025/11/11 18:24:19 [GetUserByUsername] Found user devidandersoncrypto (ID: 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868)
+2025/11/11 18:24:19 [GetUserByUsername] avatar_url from DB: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:19 [GetUserByUsername] header_url from DB: 
+2025/11/11 18:24:19 [GetUserByUsername] After ToPublic() - avatar_url: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:19 [GetUserByUsername] After ToPublic() - header_url: 
+[18:24:19] 200 - GET /api/users/username/devidandersoncrypto (    271.792µs)
+2025/11/11 18:24:19 [GetUserByUsername] Looking up user: devidandersoncrypto
+2025/11/11 18:24:19 [GetUserByUsername] Looking up user: devidandersoncrypto
+2025/11/11 18:24:19 [GetUserByUsername] Found user devidandersoncrypto (ID: 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868)
+2025/11/11 18:24:19 [GetUserByUsername] avatar_url from DB: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:19 [GetUserByUsername] header_url from DB: 
+2025/11/11 18:24:19 [GetUserByUsername] After ToPublic() - avatar_url: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:19 [GetUserByUsername] After ToPublic() - header_url: 
+[18:24:19] 200 - GET /api/users/username/devidandersoncrypto (    301.167µs)
+2025/11/11 18:24:19 [GetUserByUsername] Found user devidandersoncrypto (ID: 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868)
+2025/11/11 18:24:19 [GetUserByUsername] avatar_url from DB: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:19 [GetUserByUsername] header_url from DB: 
+2025/11/11 18:24:19 [GetUserByUsername] After ToPublic() - avatar_url: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:19 [GetUserByUsername] After ToPublic() - header_url: 
+[18:24:19] 200 - GET /api/users/username/devidandersoncrypto (    233.709µs)
+2025/11/11 18:24:19 [GetUserByUsername] Looking up user: devidandersoncrypto
+[18:24:19] 200 - GET /api/widgets/news (    516.375µs)
+2025/11/11 18:24:19 [GetUserByUsername] Found user devidandersoncrypto (ID: 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868)
+2025/11/11 18:24:19 [GetUserByUsername] avatar_url from DB: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:19 [GetUserByUsername] header_url from DB: 
+2025/11/11 18:24:19 [GetUserByUsername] After ToPublic() - avatar_url: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:19 [GetUserByUsername] After ToPublic() - header_url: 
+[18:24:19] 200 - GET /api/users/username/devidandersoncrypto (    808.375µs)
+[18:24:19] 200 - GET /api/widgets/trending-tickers (     319.25µs)
+2025/11/11 18:24:19 [GetUserByUsername] Found user devidandersoncrypto (ID: 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868)
+2025/11/11 18:24:19 [GetUserByUsername] avatar_url from DB: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:19 [GetUserByUsername] header_url from DB: 
+2025/11/11 18:24:19 [GetUserByUsername] After ToPublic() - avatar_url: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:19 [GetUserByUsername] After ToPublic() - header_url: 
+[18:24:19] 200 - GET /api/users/username/devidandersoncrypto (  15.083875ms)
+2025/11/11 18:24:19 [GetUserByUsername] Found user devidandersoncrypto (ID: 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868)
+2025/11/11 18:24:19 [GetUserByUsername] avatar_url from DB: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:19 [GetUserByUsername] header_url from DB: 
+2025/11/11 18:24:19 [GetUserByUsername] After ToPublic() - avatar_url: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:19 [GetUserByUsername] After ToPublic() - header_url: 
+[18:24:19] 200 - GET /api/users/username/devidandersoncrypto (  14.774583ms)
+[18:24:19] 200 - GET /api/widgets/top-authors (    527.292µs)
+[18:24:19] 200 - GET /api/widgets/news (   6.139042ms)
+[18:24:28] 200 - GET /api/auth/google (    290.625µs)
+2025/11/11 18:24:31 === Google OAuth Callback Started ===
+2025/11/11 18:24:31 Request URL: /api/auth/google/callback?state=qvZ82kzRU0jCpfTMIM6dLLF3OqTW87inKx2XcR021VM%3D&code=4%2F0Ab32j93lvomlvCe5vwQlQQdcKB0KJOv6C-BRrKafsnVI2Y_0Q0Y6wSiwHglvxjIKyJ2v5Q&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+openid&authuser=1&prompt=none
+2025/11/11 18:24:31 Query params: map[authuser:1 code:4/0Ab32j93lvomlvCe5vwQlQQdcKB0KJOv6C-BRrKafsnVI2Y_0Q0Y6wSiwHglvxjIKyJ2v5Q prompt:none scope:email profile https://www.googleapis.com/auth/userinfo.email https://www.googleapis.com/auth/userinfo.profile openid state:qvZ82kzRU0jCpfTMIM6dLLF3OqTW87inKx2XcR021VM=]
+2025/11/11 18:24:31 Code present: true, State present: true
+2025/11/11 18:24:31 State verification - found: true, provider: google
+2025/11/11 18:24:31 State deleted from cache
+2025/11/11 18:24:31 Exchanging code for token...
+2025/11/11 18:24:31 Token exchange successful, AccessToken present: true
+2025/11/11 18:24:31 Creating OAuth client with received token...
+2025/11/11 18:24:31 Fetching user info from Google OIDC endpoint...
+2025/11/11 18:24:32 User info response status: 200
+2025/11/11 18:24:32 User info body: {
+  "sub": "100647176838658987118",
+  "name": "Devid",
+  "given_name": "Devid",
+  "picture": "https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg\u003ds96-c",
+  "email": "devidandersoncrypto@gmail.com",
+  "email_verified": true
+}
+2025/11/11 18:24:32 Parsed user: ID=100647176838658987118, Email=devidandersoncrypto@gmail.com, Name=Devid
+2025/11/11 18:24:32 Processing OAuth user...
+2025/11/11 18:24:32 === Processing OAuth User ===
+2025/11/11 18:24:32 Provider: google, ProviderID: 100647176838658987118, Email: devidandersoncrypto@gmail.com, Name: Devid, EmailVerified: false
+2025/11/11 18:24:32 Search by OAuth provider result: found=false, err=record not found
+2025/11/11 18:24:32 Email already exists for user: 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868 - auto-linking OAuth account
+2025/11/11 18:24:32 ✅ OAuth account auto-linked to existing user: 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868
+2025/11/11 18:24:32 Generating authentication tokens...
+2025/11/11 18:24:32 Tokens generated successfully
+2025/11/11 18:24:32 Creating user session...
+2025/11/11 18:24:32 Session created: ID=9254e04c-0036-4b23-9e44-392229772f78
+2025/11/11 18:24:32 OAuth login successful for user: 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868
+2025/11/11 18:24:32 ✅ OAuth cookies set, redirecting to frontend: http://localhost:5173/auth/callback?success=true
+[18:24:31] 302 - GET /api/auth/google/callback ( 973.878375ms)
+[18:24:32] 200 - GET /api/users/me (    909.875µs)
+[18:24:32] 200 - GET /api/users/me (    767.042µs)
+[18:24:32] 200 - GET /api/users/me (   1.019166ms)
+[18:24:32] 204 - OPTIONS /api/notifications (        8.5µs)
+[18:24:32] 204 - OPTIONS /api/notifications/unread-count (      3.208µs)
+2025/11/11 18:24:33 [WebSocket] New connection attempt from 127.0.0.1
+2025/11/11 18:24:33 [WebSocket] Token validated for user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868
+[18:24:32] 101 - GET /ws/notifications (    121.834µs)
+2025/11/11 18:24:33 [WebSocket] Connection upgraded successfully
+2025/11/11 18:24:33 [WebSocket] Connection established for user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868
+2025/11/11 18:24:33 WebSocket client connected for user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868
+2025/11/11 18:24:33 [WebSocket] Subscribing to Redis channel for user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868
+2025/11/11 18:24:33 [WebSocket] Sending message to user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868: {Type:connected Payload:map[message:Connected to notification stream userId:8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868]}
+2025/11/11 18:24:33 [WebSocket] Message sent successfully to user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868
+[18:24:32] 200 - GET /api/notifications (   3.577208ms)
+[18:24:32] 200 - GET /api/timeline/explore (   4.556833ms)
+[18:24:32] 200 - GET /api/notifications/unread-count (   7.814459ms)
+[18:24:32] 200 - GET /api/notifications/unread-count (    987.208µs)
+2025/11/11 18:24:33 [GetUserByUsername] Looking up user: devidandersoncrypto
+2025/11/11 18:24:33 [GetUserByUsername] Looking up user: devidandersoncrypto
+2025/11/11 18:24:33 [GetUserByUsername] Found user devidandersoncrypto (ID: 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868)
+2025/11/11 18:24:33 [GetUserByUsername] avatar_url from DB: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:33 [GetUserByUsername] header_url from DB: 
+2025/11/11 18:24:33 [GetUserByUsername] After ToPublic() - avatar_url: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:33 [GetUserByUsername] After ToPublic() - header_url: 
+[18:24:32] 200 - GET /api/users/username/devidandersoncrypto (    607.375µs)
+2025/11/11 18:24:33 [GetUserByUsername] Found user devidandersoncrypto (ID: 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868)
+2025/11/11 18:24:33 [GetUserByUsername] avatar_url from DB: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:33 [GetUserByUsername] header_url from DB: 
+2025/11/11 18:24:33 [GetUserByUsername] After ToPublic() - avatar_url: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:33 [GetUserByUsername] After ToPublic() - header_url: 
+[18:24:32] 200 - GET /api/users/username/devidandersoncrypto (    281.792µs)
+2025/11/11 18:24:33 [GetUserByUsername] Looking up user: devidandersoncrypto
+2025/11/11 18:24:33 [GetUserByUsername] Found user devidandersoncrypto (ID: 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868)
+2025/11/11 18:24:33 [GetUserByUsername] avatar_url from DB: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:33 [GetUserByUsername] header_url from DB: 
+2025/11/11 18:24:33 [GetUserByUsername] After ToPublic() - avatar_url: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:33 [GetUserByUsername] After ToPublic() - header_url: 
+[18:24:32] 200 - GET /api/users/username/devidandersoncrypto (    198.625µs)
+2025/11/11 18:24:33 [GetUserByUsername] Looking up user: devidandersoncrypto
+2025/11/11 18:24:33 [GetUserByUsername] Found user devidandersoncrypto (ID: 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868)
+2025/11/11 18:24:33 [GetUserByUsername] avatar_url from DB: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:33 [GetUserByUsername] header_url from DB: 
+2025/11/11 18:24:33 [GetUserByUsername] After ToPublic() - avatar_url: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:33 [GetUserByUsername] After ToPublic() - header_url: 
+[18:24:32] 200 - GET /api/users/username/devidandersoncrypto (    208.667µs)
+2025/11/11 18:24:33 [GetUserByUsername] Looking up user: devidandersoncrypto
+2025/11/11 18:24:33 [GetUserByUsername] Found user devidandersoncrypto (ID: 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868)
+2025/11/11 18:24:33 [GetUserByUsername] avatar_url from DB: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:33 [GetUserByUsername] header_url from DB: 
+2025/11/11 18:24:33 [GetUserByUsername] After ToPublic() - avatar_url: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:33 [GetUserByUsername] After ToPublic() - header_url: 
+[18:24:32] 200 - GET /api/users/username/devidandersoncrypto (    197.083µs)
+2025/11/11 18:24:33 [GetUserByUsername] Looking up user: devidandersoncrypto
+2025/11/11 18:24:33 [GetUserByUsername] Found user devidandersoncrypto (ID: 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868)
+2025/11/11 18:24:33 [GetUserByUsername] avatar_url from DB: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:33 [GetUserByUsername] header_url from DB: 
+2025/11/11 18:24:33 [GetUserByUsername] After ToPublic() - avatar_url: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:33 [GetUserByUsername] After ToPublic() - header_url: 
+[18:24:32] 200 - GET /api/users/username/devidandersoncrypto (    172.542µs)
+2025/11/11 18:24:33 [GetUserByUsername] Looking up user: devidandersoncrypto
+2025/11/11 18:24:33 [GetUserByUsername] Looking up user: devidandersoncrypto
+2025/11/11 18:24:33 [GetUserByUsername] Found user devidandersoncrypto (ID: 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868)
+2025/11/11 18:24:33 [GetUserByUsername] avatar_url from DB: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:33 [GetUserByUsername] header_url from DB: 
+2025/11/11 18:24:33 [GetUserByUsername] After ToPublic() - avatar_url: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:33 [GetUserByUsername] After ToPublic() - header_url: 
+[18:24:32] 200 - GET /api/users/username/devidandersoncrypto (    312.042µs)
+2025/11/11 18:24:33 [GetUserByUsername] Looking up user: devidandersoncrypto
+2025/11/11 18:24:33 [GetUserByUsername] Found user devidandersoncrypto (ID: 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868)
+2025/11/11 18:24:33 [GetUserByUsername] avatar_url from DB: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:33 [GetUserByUsername] header_url from DB: 
+2025/11/11 18:24:33 [GetUserByUsername] After ToPublic() - avatar_url: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:33 [GetUserByUsername] After ToPublic() - header_url: 
+[18:24:32] 200 - GET /api/users/username/devidandersoncrypto (    173.792µs)
+2025/11/11 18:24:33 [GetUserByUsername] Found user devidandersoncrypto (ID: 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868)
+2025/11/11 18:24:33 [GetUserByUsername] avatar_url from DB: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:33 [GetUserByUsername] header_url from DB: 
+2025/11/11 18:24:33 [GetUserByUsername] After ToPublic() - avatar_url: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:33 [GetUserByUsername] After ToPublic() - header_url: 
+[18:24:32] 200 - GET /api/users/username/devidandersoncrypto (    436.208µs)
+2025/11/11 18:24:33 [GetUserByUsername] Looking up user: devidandersoncrypto
+2025/11/11 18:24:33 [GetUserByUsername] Looking up user: devidandersoncrypto
+2025/11/11 18:24:33 [GetUserByUsername] Found user devidandersoncrypto (ID: 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868)
+2025/11/11 18:24:33 [GetUserByUsername] avatar_url from DB: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:33 [GetUserByUsername] header_url from DB: 
+2025/11/11 18:24:33 [GetUserByUsername] After ToPublic() - avatar_url: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:33 [GetUserByUsername] After ToPublic() - header_url: 
+[18:24:32] 200 - GET /api/users/username/devidandersoncrypto (    274.583µs)
+2025/11/11 18:24:33 [GetUserByUsername] Found user devidandersoncrypto (ID: 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868)
+2025/11/11 18:24:33 [GetUserByUsername] avatar_url from DB: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:33 [GetUserByUsername] header_url from DB: 
+2025/11/11 18:24:33 [GetUserByUsername] After ToPublic() - avatar_url: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:33 [GetUserByUsername] After ToPublic() - header_url: 
+[18:24:32] 200 - GET /api/users/username/devidandersoncrypto (    172.875µs)
+[18:24:32] 200 - GET /api/widgets/news (    165.125µs)
+[18:24:32] 200 - GET /api/widgets/news (    130.667µs)
+[18:24:32] 200 - GET /api/widgets/trending-tickers (    221.792µs)
+[18:24:32] 204 - OPTIONS /api/widgets/my-earnings (      2.083µs)
+[18:24:32] 204 - OPTIONS /api/widgets/my-activity (      2.708µs)
+[18:24:32] 200 - GET /api/widgets/top-authors (   1.099167ms)
+[18:24:32] 200 - GET /api/widgets/my-earnings (     43.667µs)
+[18:24:32] 200 - GET /api/widgets/my-activity (    1.61175ms)
+Saving temp file to: storage/media/temp_dc8c7284-2f8a-41f5-a256-3f96e9746197.jpg
+📁 File saved locally: http://localhost:8080/storage/media/dc8c7284-2f8a-41f5-a256-3f96e9746197.jpg
+✅ Media saved successfully: ID=20a5ca94-b84e-448e-a891-a010ccf8f063, URL=http://localhost:8080/storage/media/dc8c7284-2f8a-41f5-a256-3f96e9746197.jpg
+[18:24:52] 201 - POST /api/media/upload (  45.578333ms)
+[18:24:52] 204 - OPTIONS /api/posts/ (      5.541µs)
+[CreatePost DEBUG] Request received:
+  Content: 12
+  Metadata: map[category:Education market:Crypto sentiment:bullish]
+
+========== [CreatePost] ACCESS LEVEL TRANSFORM DEBUG ==========
+Исходное значение из запроса (req.AccessLevel): 'pay-per-post'
+Локальная переменная accessLevel: 'pay-per-post'
+Длина строки accessLevel: 12
+Байты accessLevel: [112 97 121 45 112 101 114 45 112 111 115 116]
+post.AccessLevel ПЕРЕД преобразованием: 'pay-per-post'
+Длина post.AccessLevel: 12
+Сравнение с 'paid': false
+Сравнение с 'pay-per-view': false
+❌ Преобразование НЕ сработало! Значение: 'pay-per-post'
+post.AccessLevel ПОСЛЕ преобразования: 'pay-per-post'
+==================================================
+
+[CreatePost DEBUG] Saving post with metadata: map[category:Education market:Crypto sentiment:bullish]
+[CreatePost DEBUG] Post saved with ID: b31ad282-1f47-455b-ac85-10ccb32d892d
+[CreatePost DEBUG] Metadata after save: map[category:Education market:Crypto sentiment:bullish]
+[CreatePost DEBUG] Final post metadata: map[category:Education market:Crypto sentiment:bullish]
+
+========== [CreatePost] ФИНАЛЬНЫЙ ОТВЕТ ==========
+Post ID: b31ad282-1f47-455b-ac85-10ccb32d892d
+Post.AccessLevel (Go struct): pay-per-post
+Post.PriceCents (Go struct): 500
+Post.ReplyPolicy (Go struct): everyone
+Post.UserID (Go struct): 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868
+Post.ContentHTML (Go struct): 12
+Post.CreatedAt (Go struct): 2025-11-11 18:24:52.849866 +0700 +07
+Post.UpdatedAt (Go struct): 2025-11-11 18:24:52.849866 +0700 +07
+
+JSON который будет отправлен клиенту:
+{"id":"b31ad282-1f47-455b-ac85-10ccb32d892d","userId":"8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868","content":"12","contentHTML":"12","visibility":"public","isPaid":false,"isPremium":false,"priceCents":500,"accessLevel":"pay-per-post","replyPolicy":"everyone","likesCount":0,"retweetsCount":0,"repliesCount":0,"viewsCount":0,"metadata":{"category":"Education","market":"Crypto","sentiment":"bullish"},"createdAt":"2025-11-11T18:24:52.849866+07:00","updatedAt":"2025-11-11T18:24:52.849866+07:00","user":{"id":"8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868","username":"devidandersoncrypto","email":"devidandersoncrypto@gmail.com","first_name":"","last_name":"","display_name":"Devid","bio":"","location":"","website":"","role":"","sectors":"","avatar_url":"https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c","header_url":"","oauth_provider":"google","oauth_provider_id":"100647176838658987118","is_2fa_enabled":false,"verification_method":"email","is_email_verified":false,"is_phone_verified":false,"totp_enabled":false,"is_deleted":false,"username_changes_count":0,"verified":false,"subscription_price":0,"followers_count":0,"following_count":0,"posts_count":0,"private_account":false,"allow_comments":true,"created_at":"2025-11-11T14:37:59.789696+07:00","updated_at":"2025-11-11T18:24:32.354815+07:00","last_active_at":"2025-11-11T18:24:32.354704+07:00"},"media":[{"id":"20a5ca94-b84e-448e-a891-a010ccf8f063","user_id":"8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868","post_id":"b31ad282-1f47-455b-ac85-10ccb32d892d","type":"image","url":"http://localhost:8080/storage/media/dc8c7284-2f8a-41f5-a256-3f96e9746197.jpg","thumbnail_url":"http://localhost:8080/storage/media/thumb_dc8c7284-2f8a-41f5-a256-3f96e9746197.jpg","width":1500,"height":500,"size_bytes":65504,"status":"ready","processed_at":"2025-11-11T18:24:52.843192+07:00","created_at":"2025-11-11T18:24:52.843192+07:00"}]}
+==================================================
+
+[18:24:52] 201 - POST /api/posts/ (   5.068583ms)
+[18:24:52] 200 - GET /api/timeline/explore (   1.785292ms)
+[18:24:52] 200 - GET /storage/media/dc8c7284-2f8a-41f5-a256-3f96e9746197.jpg (     87.541µs)
+2025/11/11 18:24:52 [GetUserByUsername] Looking up user: devidandersoncrypto
+2025/11/11 18:24:52 [GetUserByUsername] Found user devidandersoncrypto (ID: 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868)
+2025/11/11 18:24:52 [GetUserByUsername] avatar_url from DB: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:52 [GetUserByUsername] header_url from DB: 
+2025/11/11 18:24:52 [GetUserByUsername] After ToPublic() - avatar_url: https://lh3.googleusercontent.com/a/ACg8ocLyCJspz9YQMDtq3kJNNDjW_pYIa6sgHyiUB8SUCfDbiJiakg=s96-c
+2025/11/11 18:24:52 [GetUserByUsername] After ToPublic() - header_url: 
+[18:24:52] 200 - GET /api/users/username/devidandersoncrypto (    436.917µs)
+2025/11/11 18:25:03 [WebSocket] Sending ping to user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868
+2025/11/11 18:25:03 [WebSocket] Received pong from user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868
+2025/11/11 18:25:03 [WebSocket] Received message from user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868, type: 1, data: {"type":"ping","payload":{}}
+2025/11/11 18:25:03 [WebSocket] Parsed message from user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868: map[payload:map[] type:ping]
+2025/11/11 18:25:33 [WebSocket] Sending ping to user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868
+2025/11/11 18:25:33 [WebSocket] Received pong from user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868
+2025/11/11 18:25:33 [WebSocket] Received message from user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868, type: 1, data: {"type":"ping","payload":{}}
+2025/11/11 18:25:33 [WebSocket] Parsed message from user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868: map[payload:map[] type:ping]
+2025/11/11 18:26:03 [WebSocket] Sending ping to user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868
+2025/11/11 18:26:03 [WebSocket] Received pong from user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868
+2025/11/11 18:26:03 [WebSocket] Received message from user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868, type: 1, data: {"type":"ping","payload":{}}
+2025/11/11 18:26:03 [WebSocket] Parsed message from user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868: map[payload:map[] type:ping]
+2025/11/11 18:26:33 [WebSocket] Sending ping to user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868
+2025/11/11 18:26:33 [WebSocket] Received pong from user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868
+2025/11/11 18:26:33 [WebSocket] Received message from user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868, type: 1, data: {"type":"ping","payload":{}}
+2025/11/11 18:26:33 [WebSocket] Parsed message from user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868: map[payload:map[] type:ping]
+2025/11/11 18:27:03 [WebSocket] Sending ping to user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868
+2025/11/11 18:27:03 [WebSocket] Received pong from user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868
+2025/11/11 18:27:03 [WebSocket] Received message from user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868, type: 1, data: {"type":"ping","payload":{}}
+2025/11/11 18:27:03 [WebSocket] Parsed message from user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868: map[payload:map[] type:ping]
+2025/11/11 18:27:33 [WebSocket] Sending ping to user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868
+2025/11/11 18:27:33 [WebSocket] Received pong from user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868
+2025/11/11 18:27:33 [WebSocket] Received message from user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868, type: 1, data: {"type":"ping","payload":{}}
+2025/11/11 18:27:33 [WebSocket] Parsed message from user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868: map[payload:map[] type:ping]
+2025/11/11 18:28:03 [WebSocket] Sending ping to user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868
+2025/11/11 18:28:03 [WebSocket] Received pong from user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868
+2025/11/11 18:28:03 [WebSocket] Received message from user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868, type: 1, data: {"type":"ping","payload":{}}
+2025/11/11 18:28:03 [WebSocket] Parsed message from user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868: map[payload:map[] type:ping]
+2025/11/11 18:28:33 [WebSocket] Sending ping to user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868
+2025/11/11 18:28:33 [WebSocket] Received pong from user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868
+2025/11/11 18:28:33 [WebSocket] Received message from user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868, type: 1, data: {"type":"ping","payload":{}}
+2025/11/11 18:28:33 [WebSocket] Parsed message from user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868: map[payload:map[] type:ping]
+2025/11/11 18:29:03 [WebSocket] Sending ping to user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868
+2025/11/11 18:29:03 [WebSocket] Received pong from user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868
+2025/11/11 18:29:03 [WebSocket] Received message from user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868, type: 1, data: {"type":"ping","payload":{}}
+2025/11/11 18:29:03 [WebSocket] Parsed message from user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868: map[payload:map[] type:ping]
+2025/11/11 18:29:33 [WebSocket] Sending ping to user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868
+2025/11/11 18:29:33 [WebSocket] Received pong from user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868
+2025/11/11 18:29:33 [WebSocket] Received message from user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868, type: 1, data: {"type":"ping","payload":{}}
+2025/11/11 18:29:33 [WebSocket] Parsed message from user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868: map[payload:map[] type:ping]
+2025/11/11 18:30:03 [WebSocket] Sending ping to user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868
+2025/11/11 18:30:03 [WebSocket] Received pong from user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868
+2025/11/11 18:30:03 [WebSocket] Received message from user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868, type: 1, data: {"type":"ping","payload":{}}
+2025/11/11 18:30:03 [WebSocket] Parsed message from user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868: map[payload:map[] type:ping]
+2025/11/11 18:30:33 [WebSocket] Sending ping to user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868
+2025/11/11 18:30:33 [WebSocket] Received pong from user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868
+2025/11/11 18:30:33 [WebSocket] Received message from user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868, type: 1, data: {"type":"ping","payload":{}}
+2025/11/11 18:30:33 [WebSocket] Parsed message from user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868: map[payload:map[] type:ping]
+2025/11/11 18:31:03 [WebSocket] Sending ping to user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868
+2025/11/11 18:31:03 [WebSocket] Received pong from user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868
+2025/11/11 18:31:03 [WebSocket] Received message from user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868, type: 1, data: {"type":"ping","payload":{}}
+2025/11/11 18:31:03 [WebSocket] Parsed message from user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868: map[payload:map[] type:ping]
+2025/11/11 18:31:33 [WebSocket] Sending ping to user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868
+2025/11/11 18:31:33 [WebSocket] Received pong from user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868
+2025/11/11 18:31:33 [WebSocket] Received message from user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868, type: 1, data: {"type":"ping","payload":{}}
+2025/11/11 18:31:33 [WebSocket] Parsed message from user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868: map[payload:map[] type:ping]
+2025/11/11 18:32:03 [WebSocket] Sending ping to user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868
+2025/11/11 18:32:03 [WebSocket] Received pong from user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868
+2025/11/11 18:32:03 [WebSocket] Received message from user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868, type: 1, data: {"type":"ping","payload":{}}
+2025/11/11 18:32:03 [WebSocket] Parsed message from user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868: map[payload:map[] type:ping]
+2025/11/11 18:32:04 
+🛑 Shutting down server...
+2025/11/11 18:32:04 [WebSocket] Closing connection for user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868
+2025/11/11 18:32:04 WebSocket client disconnected for user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868
+2025/11/11 18:32:04 [WebSocket] Send channel closed for user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868
+2025/11/11 18:32:04 [WebSocket] Closing write pump for user 8d57fbed-0c2b-4ff0-a0dc-6f62c2eb5868
